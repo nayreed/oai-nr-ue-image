@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="oai-nr-ue: The 5G UE that reads Ambient IoT Tags">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect x="1" y="1" width="1278" height="298" rx="18" fill="url(#g)" stroke="#3d444d"/>
+<circle cx="150" cy="150" r="16" fill="#2fc79a"/>
+<path d="M 177.3 115.7 A 44 44 0 0 1 177.3 184.3" fill="none" stroke="#2fc79a" stroke-width="5" stroke-linecap="round" opacity="0.95"/>
+<path d="M 195.9 92.3 A 74 74 0 0 1 195.9 207.7" fill="none" stroke="#2fc79a" stroke-width="5" stroke-linecap="round" opacity="0.70"/>
+<path d="M 214.5 68.9 A 104 104 0 0 1 214.5 231.1" fill="none" stroke="#2fc79a" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+<rect x="285" y="91" width="14" height="14" rx="3" fill="#e6edf3" opacity="0.8"/>
+<path d="M 278 87 A 15 15 0 0 0 278 109" fill="none" stroke="#2fc79a" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+<rect x="305" y="149" width="14" height="14" rx="3" fill="#e6edf3" opacity="0.8"/>
+<path d="M 298 145 A 15 15 0 0 0 298 167" fill="none" stroke="#2fc79a" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+<rect x="283" y="205" width="14" height="14" rx="3" fill="#e6edf3" opacity="0.8"/>
+<path d="M 276 201 A 15 15 0 0 0 276 223" fill="none" stroke="#2fc79a" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+<text x="380" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="2.5" fill="#9198a1">GHCR.IO/NAYREED</text>
+<text x="380" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="72" font-weight="700" fill="#e6edf3">oai-nr-ue</text>
+<text x="380" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="600" fill="#2fc79a">The 5G UE that reads Ambient IoT Tags</text>
+<text x="380" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#9198a1">3GPP Rel-19 Ambient IoT  ·  built on OpenAirInterface  ·  tested end to end in CI</text>
+</svg>
